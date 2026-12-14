@@ -1,50 +1,5 @@
 [
   {
-    "brand": "Petlas",
-    "model": "Snowmaster 2",
-    "size": {
-      "width": 205,
-      "profile": 55,
-      "diameter": 16
-    },
-    "season": "Зимние",
-    "loadIndex": "91 (до 615 кг)",
-    "speedIndex": "H (до 210 км/ч)",
-    "price": 1090,
-    "images": "img/tires/passenger/winter/Petlas/Snowmaster2.png"
-  },
-
-  {
-    "brand": "Windforce",
-    "model": "Snowblazer",
-    "size": {
-      "width": 205,
-      "profile": 55,
-      "diameter": 16
-    },
-    "season": "Зимние",
-    "loadIndex": "94 (до 670 кг)",
-    "speedIndex": "H (до 210 км/ч)",
-    "price": 990,
-    "images": "img/tires/passenger/winter/Windforce/Snowblazer.jpg"
-  },
-
-  {
-    "brand": "Sailun",
-    "model": "Ice Blazer Alpine 2",
-    "size": {
-      "width": 205,
-      "profile": 55,
-      "diameter": 16
-    },
-    "season": "Зимние",
-    "loadIndex": "91 (до 615 кг)",
-    "speedIndex": "H (до 210 км/ч)",
-    "price": 1070,
-    "images": "img/tires/passenger/winter/Sailun/IceBlazerAlpine2.jpg"
-  },
-
-  {
     "brand": "iLINK",
     "model": "IL868 Winter",
     "size": {
@@ -55,9 +10,101 @@
     "season": "Зимние",
     "loadIndex": "91 (до 615 кг)",
     "speedIndex": "H (до 210 км/ч)",
-    "price": 1150,
+    "price": 950,
     "images": "img/tires/passenger/winter/iLink/IL868Winter.jpg"
   },
+
+  {
+    "brand": "Delmax",
+    "model": "Ultima Snow",
+    "size": {
+      "width": 205,
+      "profile": 55,
+      "diameter": 16
+    },
+    "season": "Зимние",
+    "loadIndex": "94 (до 670 кг)",
+    "speedIndex": "V (до 240 км/ч) XL",
+    "price": 970,
+    "images": "img/tires/passenger/winter/Delmax/ultimaSnow.png"
+  },
+
+  {
+    "brand": "Delmax",
+    "model": "Ultima Ice",
+    "size": {
+      "width": 205,
+      "profile": 55,
+      "diameter": 16
+    },
+    "season": "Зимние",
+    "loadIndex": "94 (до 670 кг)",
+    "speedIndex": "T (до 190 км/ч XL",
+    "price": 980,
+    "images": "img/tires/passenger/winter/Delmax/ultima-ice.png"
+  },
+
+  {
+    "brand": "Habilead",
+    "model": "AW33",
+    "size": {
+      "width": 205,
+      "profile": 55,
+      "diameter": 16
+    },
+    "season": "Зимние",
+    "loadIndex": "91 (до 615 кг)",
+    "speedIndex": "H (до 210 км/ч)",
+    "price": 1030,
+    "images": "img/tires/passenger/winter/Habilead/aw33.webp"
+  },
+
+  {
+    "brand": "Rovelo",
+    "model": "RWS-677",
+    "size": {
+      "width": 205,
+      "profile": 55,
+      "diameter": 16
+    },
+    "season": "Зимние",
+    "loadIndex": "91 (до 615 кг)",
+    "speedIndex": "T (до 190 км/ч)",
+    "price": 1130,
+    "images": "img/tires/passenger/winter/Rovelo/RWS677.png"
+  },
+
+  {
+    "brand": "Petlas",
+    "model": "Snowmaster 2",
+    "size": {
+      "width": 205,
+      "profile": 55,
+      "diameter": 16
+    },
+    "season": "Зимние",
+    "loadIndex": "91 (до 615 кг)",
+    "speedIndex": "H (до 210 км/ч)",
+    "price": 1190,
+    "images": "img/tires/passenger/winter/Petlas/Snowmaster2.png"
+  },
+
+  {
+    "brand": "Laufenn",
+    "model": "i-Fit LW31",
+    "size": {
+      "width": 205,
+      "profile": 55,
+      "diameter": 16
+    },
+    "season": "Зимние",
+    "loadIndex": "91 (до 615 кг)",
+    "speedIndex": "T (до 190 км/ч)",
+    "price": 1370,
+    "images": "img/tires/passenger/winter/Laufenn/LW31.jpg"
+  },
+
+
 
   {
     "brand": "Windforce",
@@ -75,18 +122,48 @@
   },
 
   {
-    "brand": "Petlas",
-    "model": "Snowmaster 2",
+    "brand": "Autogreen",
+    "model": "WinterCross WL6",
     "size": {
       "width": 205,
       "profile": 60,
       "diameter": 16
     },
     "season": "Зимние",
-    "loadIndex": "96 (до 710 кг)",
+    "loadIndex": "92 (до 630 кг)",
+    "speedIndex": "Q (до 160 км/ч)",
+    "price": 1070,
+    "images": "img/tires/passenger/winter/Autogreen/wl6.webp"
+  },
+
+  {
+    "brand": "Habilead",
+    "model": "AW33",
+    "size": {
+      "width": 205,
+      "profile": 60,
+      "diameter": 16
+    },
+    "season": "Зимние",
+    "loadIndex": "92 (до 630 кг)",
+    "speedIndex": "H (до 210 км/ч) XL",
+    "price": 1090,
+    "images": "img/tires/passenger/winter/Habilead/AW33.webp"
+  },
+
+  {
+    "brand": "Rovelo",
+    "model": "RWT-768",
+    "size": {
+      "width": 205,
+      "profile": 60,
+      "diameter": 16
+    },
+    "season": "Зимние",
+    "loadIndex": "92 (до 630 кг)",
     "speedIndex": "H (до 210 км/ч)",
-    "price": 1230,
-    "images": "img/tires/passenger/winter/Petlas/Snowmaster2.png"
+    "price": 1170,
+    "images": "img/tires/passenger/winter/Rovelo/RWT768.png"
   },
 
   {
@@ -100,7 +177,106 @@
     "season": "Зимние",
     "loadIndex": "92 (до 630 кг)",
     "speedIndex": "T (до 190 км/ч)",
-    "price": 1180,
+    "price": 1190,
+    "images": "img/tires/passenger/winter/Rovelo/RWS677.png"
+  },
+
+  {
+    "brand": "Petlas",
+    "model": "Snowmaster 2",
+    "size": {
+      "width": 205,
+      "profile": 60,
+      "diameter": 16
+    },
+    "season": "Зимние",
+    "loadIndex": "96 (до 710 кг)",
+    "speedIndex": "H (до 210 км/ч)",
+    "price": 1290,
+    "images": "img/tires/passenger/winter/Petlas/Snowmaster2.png"
+  },
+
+
+
+  {
+    "brand": "Laufenn",
+    "model": "iFit LW31",
+    "size": {
+      "width": 205,
+      "profile": 60,
+      "diameter": 16
+    },
+    "season": "Зимние",
+    "loadIndex": "92 (до 630 кг)",
+    "speedIndex": "H (до 210 км/ч)",
+    "price": 1490,
+    "images": "img/tires/passenger/winter/Laufenn/LW31.jpg"
+  },
+
+
+
+
+
+  {
+    "brand": "Autogreen",
+    "model": "WinterCross WL6",
+    "size": {
+      "width": 215,
+      "profile": 55,
+      "diameter": 16
+    },
+    "season": "Зимние",
+    "loadIndex": "97 (до 730 кг)",
+    "speedIndex": "Q (до 160 км/ч) XL",
+    "price": 1150,
+    "images": "img/tires/passenger/winter/Autogreen/wl6.webp"
+  },
+
+
+
+
+  {
+    "brand": "Autogreen",
+    "model": "WinterCross WL6",
+    "size": {
+      "width": 215,
+      "profile": 60,
+      "diameter": 16
+    },
+    "season": "Зимние",
+    "loadIndex": "99 (до 775 кг)",
+    "speedIndex": "Q (до 160 км/ч) XL",
+    "price": 1190,
+    "images": "img/tires/passenger/winter/Autogreen/wl6.webp"
+  },
+
+  {
+    "brand": "Tracmax",
+    "model": "X-Privilo S130",
+    "size": {
+      "width": 215,
+      "profile": 60,
+      "diameter": 16
+    },
+    "season": "Зимние",
+    "loadIndex": "99 (до 775 кг)",
+    "speedIndex": "H (до 210 км/ч) XL",
+    "price": 1230,
+    "images": "img/tires/passenger/winter/Tracmax/XPriviloS130.webp"
+  },
+
+  {
+    "brand": "Rovelo",
+    "model": "RWS-677",
+    "size": {
+      "width": 215,
+      "profile": 60,
+      "diameter": 16
+    },
+    "season": "Зимние",
+    "loadIndex": "95 (до 690 кг)",
+    "speedIndex": "T (до 190 км/ч)",
+    "price": 1230,
     "images": "img/tires/passenger/winter/Rovelo/RWS677.png"
   },
 
@@ -134,35 +310,10 @@
     "images": "img/tires/passenger/winter/Hankook/WinterICeptEvo2W320.jpg"
   },
 
-  {
-  "brand": "Rovelo",
-  "model": "RWS-677",
-  "size": {
-    "width": 215,
-    "profile": 60,
-    "diameter": 16
-  },
-  "season": "Зимние",
-  "loadIndex": "95 (до 690 кг)",
-  "speedIndex": "T (до 190 км/ч)",
-  "price": 1230,
-  "images": "img/tires/passenger/winter/Rovelo/RWS677.png"
-},
 
-  {
-    "brand": "Sunwide",
-    "model": "Snowide",
-    "size": {
-      "width": 215,
-      "profile": 60,
-      "diameter": 16
-    },
-    "season": "Зимние",
-    "loadIndex": "95 (до 690 кг)",
-    "speedIndex": "H (до 210 км/ч)",
-    "price": 1190,
-    "images": "img/tires/passenger/winter/Sunwide/Snowide.jpeg/"
-  },
+
+
+
 
   {
     "brand": "Windforce",
@@ -174,14 +325,14 @@
     },
     "season": "Зимние",
     "loadIndex": "102 (до 850 кг)",
-    "speedIndex": "H (до 210 км/ч)",
+    "speedIndex": "H (до 210 км/ч) XL",
     "price": 1140,
     "images": "img/tires/passenger/winter/Windforce/Snowblazer.jpg"
   },
 
   {
-    "brand": "Sunwide",
-    "model": "S-Forche II",
+    "brand": "Habilead",
+    "model": "SnowShoes AW33",
     "size": {
       "width": 215,
       "profile": 65,
@@ -190,23 +341,7 @@
     "season": "Зимние",
     "loadIndex": "98 (до 750 кг)",
     "speedIndex": "H (до 210 км/ч)",
-    "price": 1250,
-    "images": "img/tires/passenger/winter/Sunwide/SForceII.webp"
-  }
-,
-
-  {
-    "brand": "Sailun",
-    "model": "Ice Blazer Arctic SUV",
-    "size": {
-      "width": 215,
-      "profile": 65,
-      "diameter": 16
-    },
-    "season": "Зимние",
-    "loadIndex": "102 (до 850 кг)",
-    "speedIndex": "H (до 210 км/ч)",
-    "price": 1490,
-    "images": "img/tires/passenger/winter/Sailun/IceBlazerArcticSUV.webp"
+    "price": 1340,
+    "images": "img/tires/passenger/winter/Habilead/AW33.webp"
   }
 ]
