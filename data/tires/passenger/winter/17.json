@@ -1,0 +1,63 @@
+[
+  {
+    "brand": "Autogreen",
+    "model": "WinterCross WL6",
+    "size": {
+      "width": 215,
+      "profile": 50,
+      "diameter": 17
+    },
+    "season": "Зимние",
+    "loadIndex": "95 (до 690 кг)",
+    "speedIndex": "S (до 180 км/ч) XL",
+    "price": 1190,
+    "images": "img/tires/passenger/winter/Autogreen/wl6.webp"
+  },
+
+  {
+    "brand": "Rovelo",
+    "model": "RWS-677",
+    "size": {
+      "width": 215,
+      "profile": 55,
+      "diameter": 17
+    },
+    "season": "Зимние",
+    "loadIndex": "94 (до 670 кг)",
+    "speedIndex": "T (до 190 км/ч)",
+    "price": 1290,
+    "images": "img/tires/passenger/winter/Rovelo/RWS677.png"
+  },
+
+  {
+    "brand": "Habilead",
+    "model": "IceMax RW501",
+    "size": {
+      "width": 215,
+      "profile": 55,
+      "diameter": 17
+    },
+    "season": "Зимние",
+    "loadIndex": "94 (до 670 кг)",
+    "speedIndex": "H (до 210 км/ч)",
+    "price": 1340,
+    "images": "img/tires/passenger/winter/Habilead/rw501.webp"
+  },
+
+  {
+    "brand": "Sailun",
+    "model": "Ice Blazer Arctic",
+    "size": {
+      "width": 215,
+      "profile": 55,
+      "diameter": 17
+    },
+    "season": "Зимние",
+    "loadIndex": "98 (до 750 кг)",
+    "speedIndex": "H (до 210 км/ч) XL",
+    "price": 1370,
+    "images": "img/tires/passenger/winter/Sailun/IceBlazerArctic.webp"
+  }
+
+
+]
