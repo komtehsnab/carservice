@@ -1,48 +1,4 @@
-  // весь твой fetch-код
-  /*fetch("data/tires/passenger/13.json")
-    .then(r => r.json())
-    .then(tires => {
-      const container = document.getElementById("tires13");
-      if (!container) return;
 
-      const row = (label, value) =>
-        value ? `<li class="list-group-item">${label}: ${value}</li>` : "";
-
-      container.innerHTML = tires.map(tire => {
-        const size = tire.size
-          ? `${tire.size.width}/${tire.size.profile} R${tire.size.diameter}`
-          : null;
-
-        return `
-          <div class="card" style="width: 18rem;">
-            <img
-              src="${tire.images ?? "img/no-image.png"}"
-              class="card-img p-3 tire-img"
-              alt="${tire.brand ?? ""} ${tire.model ?? ""}"
-              style="cursor:pointer"
-              onclick="openImage('${tire.images}')"
-            >
-
-
-            <div class="card-body">
-              <h5 class="card-title">
-                ${(tire.brand ?? "")} ${(tire.model ?? "")}
-                ${(tire.size.width)}/${(tire.size.profile)}
-                R${(tire.size.diameter)}
-              </h5>
-
-            </div>
-
-            <ul class="list-group list-group-flush">
-              ${row("Сезонность", tire.season)}
-              ${row("Нагрузка", tire.loadIndex)}
-              ${row("Скорость", tire.speedIndex)}
-              ${row("Цена", tire.price && tire.price + " Руб.")}
-            </ul>
-          </div>
-        `;
-      }).join("");
-    });*/
 
 function renderTires(jsonPath, containerId) {
   fetch(jsonPath)
@@ -75,7 +31,7 @@ function renderTires(jsonPath, containerId) {
 
             <div class="card-body">
               <h5 class="card-title">
-                ${tire.brand ?? ""} ${tire.model ?? ""} ${size ?? ""}
+                ${tire.brand ?? ""} ${tire.model ?? ""} <br> ${size ?? ""}
               </h5>
             </div>
 
@@ -95,6 +51,7 @@ renderTires("data/tires/passenger/winter/13.json", "13winter");
 renderTires("data/tires/passenger/winter/14.json", "14winter");
 renderTires("data/tires/passenger/winter/15.json", "15winter");
 renderTires("data/tires/passenger/winter/16.json", "16winter");
+renderTires("data/tires/passenger/winter/17.json", "17winter");
 
 renderTires("data/tires/passenger/summer/13.json", "13summer");
 renderTires("data/tires/passenger/summer/14.json", "14summer");
