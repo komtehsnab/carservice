@@ -1,22 +1,8 @@
 [
-  {
-    "brand": "Windforce",
-    "model": "Snowblazer",
-    "size": {
-      "width": 175,
-      "profile": 65,
-      "diameter": 14
-    },
-    "season": "Зимние",
-    "loadIndex": "82 (до 475 кг)",
-    "speedIndex": "T (до 190 км/ч)",
-    "price": 730,
-    "images": "img/tires/passenger/winter/Windforce/Snowblazer.jpg"
-  },
 
   {
-    "brand": "Petlas",
-    "model": "Glacier W661",
+    "brand": "Rovelo",
+    "model": "RWS-677",
     "size": {
       "width": 175,
       "profile": 65,
@@ -25,8 +11,8 @@
     "season": "Зимние",
     "loadIndex": "82 (до 475 кг)",
     "speedIndex": "T (до 190 км/ч)",
-    "price": 870,
-    "images": "img/tires/passenger/winter/Petlas/GlacierW661.png"
+    "price": 850,
+    "images": "img/tires/passenger/winter/Rovelo/RWS677.png"
   },
 
   {
@@ -45,8 +31,8 @@
   },
 
   {
-    "brand": "Rovelo",
-    "model": "RWS-677",
+    "brand": "Petlas",
+    "model": "Glacier W661",
     "size": {
       "width": 175,
       "profile": 65,
@@ -55,8 +41,8 @@
     "season": "Зимние",
     "loadIndex": "82 (до 475 кг)",
     "speedIndex": "T (до 190 км/ч)",
-    "price": 850,
-    "images": "img/tires/passenger/winter/Rovelo/RWS677.png"
+    "price": 870,
+    "images": "img/tires/passenger/winter/Petlas/GlacierW661.png"
   },
 
   {
@@ -90,8 +76,8 @@
   },
 
   {
-    "brand": "Sailun",
-    "model": "Ice Blazer Arctic",
+    "brand": "Autogreen",
+    "model": "Winter-Max U1-WL2",
     "size": {
       "width": 185,
       "profile": 65,
@@ -100,38 +86,8 @@
     "season": "Зимние",
     "loadIndex": "86 (до 530 кг)",
     "speedIndex": "T (до 190 км/ч)",
-    "price": 950,
-    "images": "img/tires/passenger/winter/Sailun/IceBlazerArctic.webp"
-  },
-
-  {
-    "brand": "Petlas",
-    "model": "Snowmaster 2",
-    "size": {
-      "width": 185,
-      "profile": 65,
-      "diameter": 14
-    },
-    "season": "Зимние",
-    "loadIndex": "86 (до 530 кг)",
-    "speedIndex": "T (до 190 км/ч)",
-    "price": 850,
-    "images": "img/tires/passenger/winter/Petlas/Snowmaster2.png"
-  },
-
-  {
-    "brand": "Windforce",
-    "model": "Snowblazer",
-    "size": {
-      "width": 185,
-      "profile": 65,
-      "diameter": 14
-    },
-    "season": "Зимние",
-    "loadIndex": "86 (до 530 кг)",
-    "speedIndex": "T (до 190 км/ч)",
-    "price": 760,
-    "images": "img/tires/passenger/winter/Windforce/Snowblazer.jpg"
+    "price": 790,
+    "images": "img/tires/passenger/winter/Autogreen/Winter-max U1-WL2.jpg"
   },
 
   {
@@ -150,8 +106,8 @@
   },
 
   {
-    "brand": "Rovelo",
-    "model": "RWT-768",
+    "brand": "Kapsen",
+    "model": "AW33",
     "size": {
       "width": 185,
       "profile": 65,
@@ -160,23 +116,113 @@
     "season": "Зимние",
     "loadIndex": "86 (до 530 кг)",
     "speedIndex": "T (до 190 км/ч)",
-    "price": 800,
-    "images": "img/tires/passenger/winter/Rovelo/RWT768.png"
+    "price": 870,
+    "images": "img/tires/passenger/winter/Kapsen/aw33.webp"
   },
 
   {
-    "brand": "Windforce",
-    "model": "Snowblazer",
+    "brand": "Petlas",
+    "model": "Snowmaster 2",
+    "size": {
+      "width": 185,
+      "profile": 65,
+      "diameter": 14
+    },
+    "season": "Зимние",
+    "loadIndex": "86 (до 530 кг)",
+    "speedIndex": "T (до 190 км/ч)",
+    "price": 890,
+    "images": "img/tires/passenger/winter/Petlas/Snowmaster2.png"
+  },
+
+  {
+    "brand": "Sailun",
+    "model": "Ice Blazer Arctic",
+    "size": {
+      "width": 185,
+      "profile": 65,
+      "diameter": 14
+    },
+    "season": "Зимние",
+    "loadIndex": "86 (до 530 кг)",
+    "speedIndex": "T (до 190 км/ч)",
+    "price": 950,
+    "images": "img/tires/passenger/winter/Sailun/IceBlazerArctic.webp"
+  },
+
+  {
+    "brand": "Delmax",
+    "model": "Snow Hunter",
     "size": {
       "width": 185,
       "profile": 70,
       "diameter": 14
     },
     "season": "Зимние",
-    "loadIndex": "92 (до 630 кг)",
+    "loadIndex": "88 (до 530 кг)",
     "speedIndex": "T (до 190 км/ч)",
-    "price": 830,
-    "images": "img/tires/passenger/winter/Windforce/Snowblazer.jpg"
+    "price": 840,
+    "images": "img/tires/passenger/winter/Delmax/SnowHunter.webp"
+  },
+
+  {
+    "brand": "Autogreen",
+    "model": "WinterCross WL6",
+    "size": {
+      "width": 185,
+      "profile": 70,
+      "diameter": 14
+    },
+    "season": "Зимние",
+    "loadIndex": "88 (до 560 кг)",
+    "speedIndex": "Q (до 160 км/ч)",
+    "price": 860,
+    "images": "img/tires/passenger/winter/Autogreen/wl6.webp"
+  },
+
+  {
+    "brand": "Habilead",
+    "model": "RW501",
+    "size": {
+      "width": 185,
+      "profile": 70,
+      "diameter": 14
+    },
+    "season": "Зимние",
+    "loadIndex": "88 (до 560 кг)",
+    "speedIndex": "T (до 190 км/ч)",
+    "price": 870,
+    "images": "img/tires/passenger/winter/Habilead/rw501.webp"
+  },
+
+  {
+    "brand": "Habilead",
+    "model": "AW33",
+    "size": {
+      "width": 185,
+      "profile": 70,
+      "diameter": 14
+    },
+    "season": "Зимние",
+    "loadIndex": "88 (до 560 кг)",
+    "speedIndex": "T (до 190 км/ч)",
+    "price": 880,
+    "images": "img/tires/passenger/winter/Habilead/AW33.webp"
+  },
+
+  {
+    "brand": "Rovelo",
+    "model": "RWS-677",
+    "size": {
+      "width": 185,
+      "profile": 70,
+      "diameter": 14
+    },
+    "season": "Зимние",
+    "loadIndex": "88 (до 560 кг)",
+    "speedIndex": "T (до 190 км/ч)",
+    "price": 890,
+    "images": "img/tires/passenger/winter/Rovelo/RWS677.png"
   },
 
   {
@@ -190,7 +236,22 @@
     "season": "Зимние",
     "loadIndex": "88 (до 560 кг)",
     "speedIndex": "T (до 190 км/ч)",
-    "price": 890,
+    "price": 920,
     "images": "img/tires/passenger/winter/Petlas/Snowmaster2.png"
+  },
+
+  {
+    "brand": "Sailun",
+    "model": "Ice Blazer Arctic",
+    "size": {
+      "width": 185,
+      "profile": 70,
+      "diameter": 14
+    },
+    "season": "Зимние",
+    "loadIndex": "88 (до 560 кг)",
+    "speedIndex": "H (до 210 км/ч)",
+    "price": 980,
+    "images": "img/tires/passenger/winter/Sailun/IceBlazerArctic.webp"
   }
 ]
