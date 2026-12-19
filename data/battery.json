@@ -7,7 +7,7 @@
     "size": "238/129/227",
     "polarity": "Обратная",
     "type": "WET",
-    "price": "1340"
+    "price": "1370"
   },
   {
     "brand": "BOSCH",
@@ -17,7 +17,7 @@
     "size": "242/175/175",
     "polarity": "Обратная",
     "type": "WET",
-    "price": "1630"
+    "price": "1770"
   },
   {
     "brand": "BOSCH",
@@ -27,11 +27,11 @@
     "size": "242/175/190",
     "polarity": "Обратная",
     "type": "WET",
-    "price": "1650"
+    "price": "1790"
   },
   {
     "brand": "BOSCH",
-    "model": "S5A05",
+    "model": "S5A05 Start-Stop",
     "ah": 60,
     "cca": 680,
     "size": "242/175/190",
@@ -61,33 +61,23 @@
   },
   {
     "brand": "BOSCH",
-    "model": "S5A08",
-    "ah": 70,
-    "cca": 760,
-    "size": "278/175/190",
+    "model": "S4026",
+    "ah": 75,
+    "cca": 630,
+    "size": "261/175/220",
     "polarity": "Обратная",
-    "type": "AGM",
-    "price": "3190"
+    "type": "WET",
+    "price": "2050"
   },
   {
     "brand": "BOSCH",
-    "model": "S4008",
-    "ah": 74,
-    "cca": 680,
+    "model": "S5008",
+    "ah": 77,
+    "cca": 780,
     "size": "278/175/190",
     "polarity": "Обратная",
     "type": "WET",
-    "price": "1950"
-  },
-  {
-    "brand": "BOSCH",
-    "model": "S5A11",
-    "ah": 80,
-    "cca": 800,
-    "size": "315/175/190",
-    "polarity": "Обратная",
-    "type": "AGM",
-    "price": "3690"
+    "price": "2390"
   },
   {
     "brand": "BOSCH",
@@ -107,10 +97,41 @@
     "size": "353/175/190",
     "polarity": "Обратная",
     "type": "WET",
-    "price": "2930"
+    "price": "2990"
   },
 
 
+
+  {
+    "brand": "ELECTRIC POWER",
+    "model": "",
+    "ah": 45,
+    "cca": 420,
+    "size": "207/175/175",
+    "polarity": "Обратная",
+    "type": "WET",
+    "price": "950"
+  },
+  {
+    "brand": "ELECTRIC POWER",
+    "model": "низкий",
+    "ah": 60,
+    "cca": 540,
+    "size": "242/175/175",
+    "polarity": "Обратная",
+    "type": "WET",
+    "price": "1210"
+  },
+  {
+    "brand": "ELECTRIC POWER",
+    "model": "",
+    "ah": 60,
+    "cca": 540,
+    "size": "242/175/190",
+    "polarity": "Обратная",
+    "type": "WET",
+    "price": "1230"
+  },
   {
     "brand": "ELECTRIC POWER",
     "model": "",
@@ -124,8 +145,18 @@
   {
     "brand": "ELECTRIC POWER",
     "model": "",
+    "ah": 72,
+    "cca": 680,
+    "size": "278/175/190",
+    "polarity": "Обратная",
+    "type": "WET",
+    "price": "1490"
+  },
+  {
+    "brand": "ELECTRIC POWER",
+    "model": "",
     "ah": 100,
-    "cca": 830,
+    "cca": 860,
     "size": "353/175/190",
     "polarity": "Обратная",
     "type": "WET",
@@ -133,6 +164,17 @@
   },
 
 
+
+  {
+    "brand": "ENERGIZER",
+    "model": "",
+    "ah": 45,
+    "cca": 330,
+    "size": "238/129/227",
+    "polarity": "Прямая",
+    "type": "WET",
+    "price": "1190"
+  },
   {
     "brand": "ENERGIZER",
     "model": "",
@@ -147,21 +189,31 @@
 
   {
     "brand": "EXIDE",
-    "model": "",
+    "model": "Start-Stop",
     "ah": 13,
     "cca": 200,
     "size": "150/90/145",
     "polarity": "Прямая",
     "type": "AGM",
-    "price": "1190"
+    "price": "1290"
   },
   {
     "brand": "EXIDE",
-    "model": "ASIA",
+    "model": "Start-Stop ASIA",
     "ah": 45,
     "cca": 380,
     "size": "238/129/227",
     "polarity": "Обратная",
+    "type": "AGM",
+    "price": "2890"
+  },
+  {
+    "brand": "EXIDE",
+    "model": "Start-Stop ASIA",
+    "ah": 45,
+    "cca": 380,
+    "size": "238/129/227",
+    "polarity": "Прямая",
     "type": "AGM",
     "price": "2890"
   },
@@ -177,6 +229,26 @@
   },
   {
     "brand": "EXIDE",
+    "model": "Prem Carbon 2.0",
+    "ah": 64,
+    "cca": 680,
+    "size": "242/175/190",
+    "polarity": "Обратная",
+    "type": "WET",
+    "price": "1790"
+  },
+  {
+    "brand": "EXIDE",
+    "model": "Start-Stop",
+    "ah": 72,
+    "cca": 760,
+    "size": "278/175/190",
+    "polarity": "Обратная",
+    "type": "AGM",
+    "price": "3190"
+  },
+  {
+    "brand": "EXIDE",
     "model": "Prem Carbon 2.0 Asia",
     "ah": 75,
     "cca": 630,
@@ -187,13 +259,13 @@
   },
   {
     "brand": "EXIDE",
-    "model": "Prem Carbon 2.0",
-    "ah": 77,
-    "cca": 760,
-    "size": "278/175/190",
+    "model": "Start-Stop",
+    "ah": 82,
+    "cca": 800,
+    "size": "315/175/190",
     "polarity": "Обратная",
-    "type": "WET",
-    "price": "2090"
+    "type": "AGM",
+    "price": "3490"
   },
   {
     "brand": "EXIDE",
@@ -205,58 +277,17 @@
     "type": "WET",
     "price": "2490"
   },
+  {
+    "brand": "EXIDE",
+    "model": "Start PRO",
+    "ah": 190,
+    "cca": 1100,
+    "size": "513/223/223",
+    "polarity": "Прямая",
+    "type": "WET",
+    "price": "3990"
+  },
 
-
-  {
-    "brand": "LUCAS",
-    "model": "",
-    "ah": 45,
-    "cca": 360,
-    "size": "207/175/175",
-    "polarity": "Обратная",
-    "type": "WET",
-    "price": "900"
-  },
-  {
-    "brand": "LUCAS",
-    "model": "низкий",
-    "ah": 60,
-    "cca": 540,
-    "size": "242/175/175",
-    "polarity": "Обратная",
-    "type": "WET",
-    "price": "1150"
-  },
-  {
-    "brand": "LUCAS",
-    "model": "",
-    "ah": 60,
-    "cca": 540,
-    "size": "242/175/190",
-    "polarity": "Обратная",
-    "type": "WET",
-    "price": "1170"
-  },
-  {
-    "brand": "LUCAS",
-    "model": "",
-    "ah": 72,
-    "cca": 720,
-    "size": "278/175/175",
-    "polarity": "Обратная",
-    "type": "WET",
-    "price": "1395"
-  },
-  {
-    "brand": "LUCAS",
-    "model": "",
-    "ah": 72,
-    "cca": 720,
-    "size": "278/175/190",
-    "polarity": "Обратная",
-    "type": "WET",
-    "price": "1415"
-  },
 
 
   {
@@ -281,7 +312,7 @@
   },
   {
     "brand": "MUTLU",
-    "model": "",
+    "model": "Start-Stop",
     "ah": 60,
     "cca": 680,
     "size": "242/175/190",
@@ -293,7 +324,7 @@
     "brand": "MUTLU",
     "model": "",
     "ah": 63,
-    "cca": 680,
+    "cca": 640,
     "size": "242/175/190",
     "polarity": "Обратная",
     "type": "WET",
@@ -301,7 +332,7 @@
   },
   {
     "brand": "MUTLU",
-    "model": "",
+    "model": "Start-Stop",
     "ah": 70,
     "cca": 760,
     "size": "278/175/190",
@@ -317,7 +348,7 @@
     "size": "261/175/220",
     "polarity": "Обратная",
     "type": "WET",
-    "price": "1790"
+    "price": "1890"
   },
   {
     "brand": "MUTLU",
@@ -362,6 +393,16 @@
   {
     "brand": "MUTLU",
     "model": "",
+    "ah": 80,
+    "cca": 740,
+    "size": "315/175/190",
+    "polarity": "Обратная",
+    "type": "WET",
+    "price": "1790"
+  },
+  {
+    "brand": "MUTLU",
+    "model": "",
     "ah": 95,
     "cca": 900,
     "size": "306/173/225",
@@ -391,6 +432,16 @@
   },
   {
     "brand": "MUTLU",
+    "model": "Asia",
+    "ah": 100,
+    "cca": 850,
+    "size": "306/173/225",
+    "polarity": "Прямая",
+    "type": "WET",
+    "price": "2290"
+  },
+  {
+    "brand": "MUTLU",
     "model": "",
     "ah": 135,
     "cca": 1000,
@@ -409,16 +460,9 @@
     "type": "WET",
     "price": "3790"
   },
-  {
-    "brand": "MUTLU",
-    "model": "",
-    "ah": 225,
-    "cca": 1450,
-    "size": "518/273/240",
-    "polarity": "Прямая",
-    "type": "WET",
-    "price": "4290"
-  },
+
+
+
 
 
   {
@@ -433,16 +477,9 @@
   },
 
 
-  {
-    "brand": "TENAX",
-    "model": "TE-B24R-2",
-    "ah": 45,
-    "cca": 330,
-    "size": "238/129/227",
-    "polarity": "Прямая",
-    "type": "WET",
-    "price": "1090"
-  },
+
+
+
   {
     "brand": "TENAX",
     "model": "TE-T5-1",
@@ -451,7 +488,7 @@
     "size": "242/175/175",
     "polarity": "Обратная",
     "type": "WET",
-    "price": "1250"
+    "price": "1270"
   },
   {
     "brand": "TENAX",
@@ -461,7 +498,7 @@
     "size": "242/175/190",
     "polarity": "Обратная",
     "type": "WET",
-    "price": "1270"
+    "price": "1290"
   },
   {
     "brand": "TENAX",
@@ -506,6 +543,19 @@
 
 
 
+
+
+
+  {
+    "brand": "VARTA",
+    "model": "Start-Stop",
+    "ah": 13,
+    "cca": 200,
+    "size": "150/87/146",
+    "polarity": "Прямая",
+    "type": "AGM",
+    "price": "1750"
+  },
   {
     "brand": "VARTA",
     "model": "A14",
@@ -534,7 +584,7 @@
     "size": "207/175/175",
     "polarity": "Обратная",
     "type": "WET",
-    "price": "1340"
+    "price": "1360"
   },
   {
     "brand": "VARTA",
@@ -558,13 +608,33 @@
   },
   {
     "brand": "VARTA",
-    "model": "N50",
+    "model": "B33",
+    "ah": 45,
+    "cca": 330,
+    "size": "238/129/227",
+    "polarity": "Прямая",
+    "type": "WET",
+    "price": "1390"
+  },
+  {
+    "brand": "VARTA",
+    "model": "A11",
+    "ah": 45,
+    "cca": 330,
+    "size": "238/129/227",
+    "polarity": "Прямая",
+    "type": "AGM",
+    "price": "2890"
+  },
+  {
+    "brand": "VARTA",
+    "model": "A9",
     "ah": 50,
     "cca": 540,
     "size": "207/175/190",
     "polarity": "Обратная",
-    "type": "EFB",
-    "price": "2090"
+    "type": "AGM",
+    "price": "2690"
   },
   {
     "brand": "VARTA",
@@ -574,7 +644,7 @@
     "size": "207/175/175",
     "polarity": "Обратная",
     "type": "WET",
-    "price": "1720"
+    "price": "1740"
   },
   {
     "brand": "VARTA",
@@ -584,7 +654,7 @@
     "size": "207/175/190",
     "polarity": "Обратная",
     "type": "WET",
-    "price": "1740"
+    "price": "1780"
   },
   {
     "brand": "VARTA",
@@ -594,7 +664,7 @@
     "size": "242/175/175",
     "polarity": "Обратная",
     "type": "WET",
-    "price": "1670"
+    "price": "1740"
   },
   {
     "brand": "VARTA",
@@ -604,7 +674,7 @@
     "size": "242/175/190",
     "polarity": "Обратная",
     "type": "WET",
-    "price": "1690"
+    "price": "1760"
   },
   {
     "brand": "VARTA",
@@ -614,7 +684,7 @@
     "size": "242/175/175",
     "polarity": "Обратная",
     "type": "WET",
-    "price": "1890"
+    "price": "1970"
   },
   {
     "brand": "VARTA",
@@ -624,7 +694,7 @@
     "size": "242/175/190",
     "polarity": "Обратная",
     "type": "WET",
-    "price": "1920"
+    "price": "1990"
   },
   {
     "brand": "VARTA",
@@ -634,7 +704,7 @@
     "size": "261/175/220",
     "polarity": "Обратная",
     "type": "WET",
-    "price": "1940"
+    "price": "2090"
   },
   {
     "brand": "VARTA",
@@ -644,7 +714,7 @@
     "size": "278/175/175",
     "polarity": "Обратная",
     "type": "WET",
-    "price": "1990"
+    "price": "2030"
   },
 
   {
@@ -655,7 +725,7 @@
     "size": "278/175/190",
     "polarity": "Обратная",
     "type": "WET",
-    "price": "2040"
+    "price": "2070"
   },
   {
     "brand": "VARTA",
@@ -665,7 +735,7 @@
     "size": "278/175/175",
     "polarity": "Обратная",
     "type": "WET",
-    "price": "2350"
+    "price": "2390"
   },
   {
     "brand": "VARTA",
@@ -675,7 +745,7 @@
     "size": "278/175/190",
     "polarity": "Обратная",
     "type": "WET",
-    "price": "2390"
+    "price": "2430"
   },
   {
     "brand": "VARTA",
@@ -726,7 +796,7 @@
     "size": "306/173/225",
     "polarity": "Обратная",
     "type": "AGM",
-    "price": "4590"
+    "price": "4690"
   },
   {
     "brand": "VARTA",
@@ -736,6 +806,19 @@
     "size": "353/175/190",
     "polarity": "Обратная",
     "type": "WET",
-    "price": "2990"
+    "price": "3190"
+  },
+
+
+
+  {
+    "brand": "ZAP",
+    "model": "PLUS EU D2",
+    "ah": 120,
+    "cca": 950,
+    "size": "350/175/230",
+    "polarity": "Обратная",
+    "type": "WET",
+    "price": "2390"
   }
 ]
