@@ -83,3 +83,11 @@ function openImage(src) {
   modal.show();
 }
 
+// Закрытие изображения
+function closeImage() {
+  const modalEl = document.getElementById("imageModal");
+
+  const modal = bootstrap.Modal.getOrCreateInstance(modalEl);
+  modal.hide();
+}
+
