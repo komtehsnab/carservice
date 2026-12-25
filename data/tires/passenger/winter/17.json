@@ -11,7 +11,7 @@
     "loadIndex": "95 (до 690 кг)",
     "speedIndex": "S (до 180 км/ч) XL",
     "price": 1190,
-    "images": "img/tires/passenger/winter/Autogreen/wl6.webp"
+    "images": "img/tires/passenger/Autogreen/wl6.webp"
   },
 
   {
@@ -26,7 +26,7 @@
     "loadIndex": "94 (до 670 кг)",
     "speedIndex": "T (до 190 км/ч)",
     "price": 1290,
-    "images": "img/tires/passenger/winter/Rovelo/RWS677.png"
+    "images": "img/tires/passenger/Rovelo/RWS677.png"
   },
 
   {
@@ -41,7 +41,7 @@
     "loadIndex": "94 (до 670 кг)",
     "speedIndex": "H (до 210 км/ч)",
     "price": 1340,
-    "images": "img/tires/passenger/winter/Habilead/rw501.jpg"
+    "images": "img/tires/passenger/Habilead/rw501.jpg"
   },
 
   {
@@ -56,7 +56,7 @@
     "loadIndex": "98 (до 750 кг)",
     "speedIndex": "H (до 210 км/ч) XL",
     "price": 1370,
-    "images": "img/tires/passenger/winter/Sailun/IceBlazerArctic.webp"
+    "images": "img/tires/passenger/Sailun/IceBlazerArctic.webp"
   }
 
 

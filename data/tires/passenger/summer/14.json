@@ -11,7 +11,7 @@
     "loadIndex": "82 (до 475 кг)",
     "speedIndex": "H (до 210 км/ч)",
     "price": 790,
-    "images": "img/tires/passenger/summer/Tracmax/XPriviloTX2.webp"
+    "images": "img/tires/passenger/Tracmax/XPriviloTX2.webp"
   },
 
   {
@@ -26,7 +26,7 @@
     "loadIndex": "82 (до 475 кг)",
     "speedIndex": "H (до 210 км/ч)",
     "price": 790,
-    "images": "img/tires/passenger/summer/Windforce/advanfors-h-p-500@2x.webp"
+    "images": "img/tires/passenger/Windforce/advanfors-h-p-500@2x.webp"
   },
 
   {
@@ -41,7 +41,7 @@
     "loadIndex": "82 (до 475 кг)",
     "speedIndex": "T (до 190 км/ч)",
     "price": 860,
-    "images": "img/tires/passenger/summer/Petlas/ElegantPT311.png"
+    "images": "img/tires/passenger/Petlas/ElegantPT311.png"
   },
 
   {
@@ -56,7 +56,7 @@
     "loadIndex": "84 (до 500 кг)",
     "speedIndex": "T (до 190 км/ч)",
     "price": 840,
-    "images": "img/tires/passenger/summer/Petlas/ElegantPT311.png"
+    "images": "img/tires/passenger/Petlas/ElegantPT311.png"
   },
 
   {
@@ -71,7 +71,7 @@
     "loadIndex": "86 (до 530 кг)",
     "speedIndex": "H (до 210 км/ч)",
     "price": 770,
-    "images": "img/tires/passenger/summer/Windforce/CatchforsHP.jpg"
+    "images": "img/tires/passenger/Windforce/CatchforsHP.jpg"
   },
 
   {
@@ -86,7 +86,7 @@
     "loadIndex": "84 (до 500 кг)",
     "speedIndex": "H (до 210 км/ч)",
     "price": 720,
-    "images": "img/tires/passenger/summer/Sunwide/Rolit6.jpg"
+    "images": "img/tires/passenger/Sunwide/Rolit6.jpg"
   },
 
   {
@@ -101,7 +101,7 @@
     "loadIndex": "86 (до 530 кг)",
     "speedIndex": "H (до 210 км/ч)",
     "price": 840,
-    "images": "img/tires/passenger/summer/Sailun/AtrezzoEco.webp"
+    "images": "img/tires/passenger/Sailun/AtrezzoEco.webp"
   },
 
   {
@@ -116,7 +116,7 @@
     "loadIndex": "86 (до 530 кг)",
     "speedIndex": "T (до 190 км/ч)",
     "price": 790,
-    "images": "img/tires/passenger/summer/Petlas/ElegantPT311.png"
+    "images": "img/tires/passenger/Petlas/ElegantPT311.png"
   },
 
   {
@@ -131,7 +131,7 @@
     "loadIndex": "90 (до 600 кг)",
     "speedIndex": "T (до 190 км/ч)",
     "price": 730,
-    "images": "img/tires/passenger/summer/Tunga/Zodiak2.webp"
+    "images": "img/tires/passenger/Tunga/Zodiak2.webp"
   },
 
   {
@@ -146,7 +146,7 @@
     "loadIndex": "88 (до 560 кг)",
     "speedIndex": "T (до 190 км/ч)",
     "price": 840,
-    "images": "img/tires/passenger/summer/Windforce/advanfors-h-p-500@2x.webp"
+    "images": "img/tires/passenger/Windforce/advanfors-h-p-500@2x.webp"
   },
 
   {
@@ -161,6 +161,6 @@
     "loadIndex": "88 (до 560 кг)",
     "speedIndex": "T (до 190 км/ч)",
     "price": 870,
-    "images": "img/tires/passenger/summer/Petlas/ElegantPT311.png"
+    "images": "img/tires/passenger/Petlas/ElegantPT311.png"
   }
 ]

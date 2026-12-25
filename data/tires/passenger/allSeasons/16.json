@@ -1,7 +1,65 @@
 [
   {
-    "brand": "Sailun",
-    "model": "Atrezzo 4Seasons",
+    "brand": "Kapsen",
+    "model": "Rassurer 4S A4",
+    "size": {
+      "width": 205,
+      "profile": 55,
+      "diameter": 16
+    },
+    "season": "Всесезонные",
+    "loadIndex": "91 (до 615 кг)",
+    "speedIndex": "V (до 240 км/ч)",
+    "price": 1110,
+    "images": "img/tires/passenger/Sailun/Atrezzo4Seasons.jpg"
+  },
+  {
+    "brand": "Delmax",
+    "model": "X-Weather II 4S",
+    "size": {
+      "width": 205,
+      "profile": 55,
+      "diameter": 16
+    },
+    "season": "Всесезонные",
+    "loadIndex": "94 (до 670 кг)",
+    "speedIndex": "V (до 240 км/ч)",
+    "price": 1030,
+    "images": "img/tires/passenger/Delmax/X-Weather II 4S.png"
+  },
+
+  {
+    "brand": "Rovelo",
+    "model": "ALL WEATHER R4S",
+    "size": {
+      "width": 205,
+      "profile": 55,
+      "diameter": 16
+    },
+    "season": "Всесезонные",
+    "loadIndex": "94 (до 670 кг)",
+    "speedIndex": "V (до 240 км/ч) XL",
+    "price": 1090,
+    "images": "img/tires/passenger/Rovelo/4s.webp"
+  },
+
+  {
+    "brand": "Delmax",
+    "model": "X-Weather II 4S",
+    "size": {
+      "width": 205,
+      "profile": 60,
+      "diameter": 16
+    },
+    "season": "Всесезонные",
+    "loadIndex": "92 (до 630 кг)",
+    "speedIndex": "H (до 210 км/ч)",
+    "price": 1070,
+    "images": "img/tires/passenger/Delmax/X-Weather II 4S.png"
+  },
+  {
+    "brand": "Windforce",
+    "model": "Catchfors A/S II",
     "size": {
       "width": 205,
       "profile": 60,
@@ -9,9 +67,24 @@
     },
     "season": "Всесезонные",
     "loadIndex": "96 (до 710 кг)",
+    "speedIndex": "H (до 210 км/ч) XL",
+    "price": 1170,
+    "images": "img/tires/passenger/Windforce/CatchforsASII.png"
+  },
+
+  {
+    "brand": "Rovelo",
+    "model": "ALL WEATHER R4S",
+    "size": {
+      "width": 215,
+      "profile": 60,
+      "diameter": 16
+    },
+    "season": "Всесезонные",
+    "loadIndex": "99 (до 775 кг)",
     "speedIndex": "V (до 240 км/ч) XL",
-    "price": 1230,
-    "images": "img/tires/passenger/allSeasons/Sailun/Atrezzo4Seasons.jpg"
+    "price": 1290,
+    "images": "img/tires/passenger/Sailun/Atrezzo4Seasons.jpg"
   },
 
   {
@@ -26,6 +99,22 @@
     "loadIndex": "99 (до 775 кг)",
     "speedIndex": "H (до 210 км/ч) XL",
     "price": 1390,
-    "images": "img/tires/passenger/allSeasons/Sailun/Atrezzo4Seasons.jpg"
+    "images": "img/tires/passenger/Sailun/Atrezzo4Seasons.jpg"
+  }
+,
+
+  {
+    "brand": "Sailun",
+    "model": "Atrezzo 4Seasons",
+    "size": {
+      "width": 215,
+      "profile": 65,
+      "diameter": 16
+    },
+    "season": "Всесезонные",
+    "loadIndex": "102 (до 850 кг)",
+    "speedIndex": "V (до 240 км/ч) XL",
+    "price": 1430,
+    "images": "img/tires/passenger/Sailun/Atrezzo4Seasons.jpg"
   }
 ]

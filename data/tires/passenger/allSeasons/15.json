@@ -1,7 +1,7 @@
 [
   {
-    "brand": "Rovelo",
-    "model": "All Weather R4S",
+    "brand": "Delmax",
+    "model": "X-Weather II 4S",
     "size": {
       "width": 185,
       "profile": 65,
@@ -10,13 +10,12 @@
     "season": "Всесезонные",
     "loadIndex": "88 (до 560 кг)",
     "speedIndex": "H (до 210 км/ч)",
-    "price": 890,
-    "images": "img/tires/passenger/allSeasons/Rovelo/4s.webp"
+    "price": 830,
+    "images": "img/tires/passenger/Delmax/X-Weather II 4S.png"
   },
-
   {
     "brand": "Windforce",
-    "model": "Catchfors A/SII",
+    "model": "Catchfors A/S II",
     "size": {
       "width": 185,
       "profile": 65,
@@ -24,29 +23,44 @@
     },
     "season": "Всесезонные",
     "loadIndex": "92 (до 630 кг)",
-    "speedIndex": "T (до 190 км/ч)",
+    "speedIndex": "T (до 190 км/ч) XL",
     "price": 890,
-    "images": "img/tires/passenger/allSeasons/Windforce/CatchforsASII.png"
+    "images": "img/tires/passenger/Windforce/CatchforsASII.png"
   },
-
   {
-    "brand": "Rovelo",
-    "model": "All Weather R4S",
+    "brand": "Sailun",
+    "model": "Atrezzo 4 Seasons",
     "size": {
-      "width": 195,
-      "profile": 60,
+      "width": 185,
+      "profile": 65,
       "diameter": 15
     },
     "season": "Всесезонные",
     "loadIndex": "88 (до 560 кг)",
     "speedIndex": "H (до 210 км/ч)",
-    "price": 930,
-    "images": "img/tires/passenger/allSeasons/Rovelo/4s.webp"
+    "price": 990,
+    "images": "img/tires/passenger/Rovelo/4s.webp"
   },
 
   {
-    "brand": "Windforce",
-    "model": "Catchfors A/SII",
+    "brand": "Delmax",
+    "model": "X-Weather II 4S",
+    "size": {
+      "width": 195,
+      "profile": 65,
+      "diameter": 15
+    },
+    "season": "Всесезонные",
+    "loadIndex": "91 (до 615 кг)",
+    "speedIndex": "H (до 210 км/ч)",
+    "price": 900,
+    "images": "img/tires/passenger/Delmax/X-Weather II 4S.png"
+  },
+
+
+  {
+    "brand": "Sailun",
+    "model": "Atrezzo 4Seasons Ultra",
     "size": {
       "width": 195,
       "profile": 65,
@@ -55,22 +69,7 @@
     "season": "Всесезонные",
     "loadIndex": "91 (до 615 кг)",
     "speedIndex": "T (до 190 км/ч)",
-    "price": 970,
-    "images": "img/tires/passenger/allSeasons/Windforce/CatchforsASII.png"
-  },
-
-  {
-    "brand": "Sailun",
-    "model": "Atrezzo 4Seasons",
-    "size": {
-      "width": 195,
-      "profile": 65,
-      "diameter": 15
-    },
-    "season": "Летние",
-    "loadIndex": "91 (до 615 кг)",
-    "speedIndex": "T (до 190 км/ч)",
-    "price": 1030,
-    "images": "img/tires/passenger/allSeasons/Sailun/Atrezzo4Seasons.jpg"
+    "price": 1070,
+    "images": "img/tires/passenger/Sailun/4Seasons Ultra.jpg"
   }
 ]

@@ -11,7 +11,7 @@
     "loadIndex": "82 (до 475 кг)",
     "speedIndex": "T (до 190 км/ч)",
     "price": 720,
-    "images": "img/tires/passenger/winter/Delmax/SnowHunter.webp"
+    "images": "img/tires/passenger/Delmax/SnowHunter.webp"
   },
 
   {
@@ -26,7 +26,7 @@
   "loadIndex": "82 (до 475 кг)",
   "speedIndex": "T (до 190 км/ч)",
   "price": 770,
-  "images": "img/tires/passenger/winter/Petlas/Snowmaster2.png"
+  "images": "img/tires/passenger/Petlas/Snowmaster2.png"
 },
 
   {
@@ -41,6 +41,6 @@
   "loadIndex": "82 (до 475 кг)",
   "speedIndex": "T (до 190 км/ч)",
   "price": 840,
-  "images": "img/tires/passenger/winter/Petlas/GlacierW661.png"
+  "images": "img/tires/passenger/Petlas/GlacierW661.png"
 }
 ]

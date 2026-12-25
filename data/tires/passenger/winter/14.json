@@ -12,7 +12,7 @@
     "loadIndex": "82 (до 475 кг)",
     "speedIndex": "T (до 190 км/ч)",
     "price": 850,
-    "images": "img/tires/passenger/winter/Rovelo/RWS677.png"
+    "images": "img/tires/passenger/Rovelo/RWS677.png"
   },
 
   {
@@ -27,7 +27,7 @@
     "loadIndex": "82 (до 475 кг)",
     "speedIndex": "T (до 190 км/ч)",
     "price": 860,
-    "images": "img/tires/passenger/winter/Petlas/Snowmaster2.png"
+    "images": "img/tires/passenger/Petlas/Snowmaster2.png"
   },
 
   {
@@ -42,7 +42,7 @@
     "loadIndex": "82 (до 475 кг)",
     "speedIndex": "T (до 190 км/ч)",
     "price": 870,
-    "images": "img/tires/passenger/winter/Petlas/GlacierW661.png"
+    "images": "img/tires/passenger/Petlas/GlacierW661.png"
   },
 
   {
@@ -57,7 +57,7 @@
     "loadIndex": "84 (до 500 кг)",
     "speedIndex": "T (до 190 км/ч)",
     "price": 890,
-    "images": "img/tires/passenger/winter/Petlas/Snowmaster2.png"
+    "images": "img/tires/passenger/Petlas/Snowmaster2.png"
   },
 
   {
@@ -72,7 +72,7 @@
     "loadIndex": "82 (до 475 кг)",
     "speedIndex": "H (до 210 км/ч)",
     "price": 890,
-    "images": "img/tires/passenger/winter/Petlas/Snowmaster2.png"
+    "images": "img/tires/passenger/Petlas/Snowmaster2.png"
   },
 
   {
@@ -87,7 +87,7 @@
     "loadIndex": "86 (до 530 кг)",
     "speedIndex": "T (до 190 км/ч)",
     "price": 790,
-    "images": "img/tires/passenger/winter/Autogreen/Winter-max U1-WL2.jpg"
+    "images": "img/tires/passenger/Autogreen/Winter-max U1-WL2.jpg"
   },
 
   {
@@ -102,7 +102,7 @@
     "loadIndex": "86 (до 530 кг)",
     "speedIndex": "T (до 190 км/ч)",
     "price": 860,
-    "images": "img/tires/passenger/winter/Rovelo/RWS677.png"
+    "images": "img/tires/passenger/Rovelo/RWS677.png"
   },
 
   {
@@ -117,7 +117,7 @@
     "loadIndex": "86 (до 530 кг)",
     "speedIndex": "T (до 190 км/ч)",
     "price": 870,
-    "images": "img/tires/passenger/winter/Kapsen/aw33.webp"
+    "images": "img/tires/passenger/Kapsen/aw33.webp"
   },
 
   {
@@ -132,7 +132,7 @@
     "loadIndex": "86 (до 530 кг)",
     "speedIndex": "T (до 190 км/ч)",
     "price": 890,
-    "images": "img/tires/passenger/winter/Petlas/Snowmaster2.png"
+    "images": "img/tires/passenger/Petlas/Snowmaster2.png"
   },
 
   {
@@ -147,7 +147,7 @@
     "loadIndex": "86 (до 530 кг)",
     "speedIndex": "T (до 190 км/ч)",
     "price": 950,
-    "images": "img/tires/passenger/winter/Sailun/IceBlazerArctic.webp"
+    "images": "img/tires/passenger/Sailun/IceBlazerArctic.webp"
   },
 
   {
@@ -162,7 +162,7 @@
     "loadIndex": "88 (до 530 кг)",
     "speedIndex": "T (до 190 км/ч)",
     "price": 840,
-    "images": "img/tires/passenger/winter/Delmax/SnowHunter.webp"
+    "images": "img/tires/passenger/Delmax/SnowHunter.webp"
   },
 
   {
@@ -177,7 +177,7 @@
     "loadIndex": "88 (до 560 кг)",
     "speedIndex": "Q (до 160 км/ч)",
     "price": 860,
-    "images": "img/tires/passenger/winter/Autogreen/wl6.webp"
+    "images": "img/tires/passenger/Autogreen/wl6.webp"
   },
 
   {
@@ -192,7 +192,7 @@
     "loadIndex": "88 (до 560 кг)",
     "speedIndex": "T (до 190 км/ч)",
     "price": 870,
-    "images": "img/tires/passenger/winter/Habilead/rw501.jpg"
+    "images": "img/tires/passenger/Habilead/rw501.jpg"
   },
 
   {
@@ -207,7 +207,7 @@
     "loadIndex": "88 (до 560 кг)",
     "speedIndex": "T (до 190 км/ч)",
     "price": 880,
-    "images": "img/tires/passenger/winter/Habilead/AW33.webp"
+    "images": "img/tires/passenger/Habilead/AW33.webp"
   },
 
   {
@@ -222,7 +222,7 @@
     "loadIndex": "88 (до 560 кг)",
     "speedIndex": "T (до 190 км/ч)",
     "price": 890,
-    "images": "img/tires/passenger/winter/Rovelo/RWS677.png"
+    "images": "img/tires/passenger/Rovelo/RWS677.png"
   },
 
   {
@@ -237,7 +237,7 @@
     "loadIndex": "88 (до 560 кг)",
     "speedIndex": "T (до 190 км/ч)",
     "price": 920,
-    "images": "img/tires/passenger/winter/Petlas/Snowmaster2.png"
+    "images": "img/tires/passenger/Petlas/Snowmaster2.png"
   },
 
   {
@@ -252,6 +252,6 @@
     "loadIndex": "88 (до 560 кг)",
     "speedIndex": "H (до 210 км/ч)",
     "price": 980,
-    "images": "img/tires/passenger/winter/Sailun/IceBlazerArctic.webp"
+    "images": "img/tires/passenger/Sailun/IceBlazerArctic.webp"
   }
 ]

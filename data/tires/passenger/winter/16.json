@@ -12,7 +12,7 @@
     "loadIndex": "94 (до 670 кг)",
     "speedIndex": "V (до 240 км/ч) XL",
     "price": 970,
-    "images": "img/tires/passenger/winter/Delmax/ultimaSnow.png"
+    "images": "img/tires/passenger/Delmax/ultimaSnow.png"
   },
 
   {
@@ -27,7 +27,7 @@
     "loadIndex": "94 (до 670 кг)",
     "speedIndex": "T (до 190 км/ч XL",
     "price": 980,
-    "images": "img/tires/passenger/winter/Delmax/ultima-ice.png"
+    "images": "img/tires/passenger/Delmax/ultima-ice.png"
   },
 
   {
@@ -42,7 +42,7 @@
     "loadIndex": "91 (до 615 кг)",
     "speedIndex": "H (до 210 км/ч)",
     "price": 1030,
-    "images": "img/tires/passenger/winter/Habilead/AW33.webp"
+    "images": "img/tires/passenger/Habilead/AW33.webp"
   },
 
   {
@@ -57,7 +57,7 @@
     "loadIndex": "91 (до 615 кг)",
     "speedIndex": "T (до 190 км/ч)",
     "price": 1130,
-    "images": "img/tires/passenger/winter/Rovelo/RWS677.png"
+    "images": "img/tires/passenger/Rovelo/RWS677.png"
   },
 
   {
@@ -72,7 +72,7 @@
     "loadIndex": "91 (до 615 кг)",
     "speedIndex": "H (до 210 км/ч)",
     "price": 1190,
-    "images": "img/tires/passenger/winter/Petlas/Snowmaster2.png"
+    "images": "img/tires/passenger/Petlas/Snowmaster2.png"
   },
 
   {
@@ -87,7 +87,7 @@
     "loadIndex": "91 (до 615 кг)",
     "speedIndex": "T (до 190 км/ч)",
     "price": 1370,
-    "images": "img/tires/passenger/winter/Laufenn/LW31.jpg"
+    "images": "img/tires/passenger/Laufenn/LW31.jpg"
   },
 
 
@@ -104,7 +104,7 @@
     "loadIndex": "92 (до 630 кг)",
     "speedIndex": "H (до 210 км/ч)",
     "price": 1050,
-    "images": "img/tires/passenger/winter/Windforce/Snowblazer.jpg"
+    "images": "img/tires/passenger/Windforce/Snowblazer.jpg"
   },
 
   {
@@ -119,7 +119,7 @@
     "loadIndex": "92 (до 630 кг)",
     "speedIndex": "Q (до 160 км/ч)",
     "price": 1070,
-    "images": "img/tires/passenger/winter/Autogreen/wl6.webp"
+    "images": "img/tires/passenger/Autogreen/wl6.webp"
   },
 
   {
@@ -134,7 +134,7 @@
     "loadIndex": "92 (до 630 кг)",
     "speedIndex": "H (до 210 км/ч) XL",
     "price": 1090,
-    "images": "img/tires/passenger/winter/Habilead/AW33.webp"
+    "images": "img/tires/passenger/Habilead/AW33.webp"
   },
 
   {
@@ -149,7 +149,7 @@
     "loadIndex": "92 (до 630 кг)",
     "speedIndex": "H (до 210 км/ч)",
     "price": 1170,
-    "images": "img/tires/passenger/winter/Rovelo/RWT768.png"
+    "images": "img/tires/passenger/Rovelo/RWT768.png"
   },
 
   {
@@ -164,7 +164,7 @@
     "loadIndex": "92 (до 630 кг)",
     "speedIndex": "T (до 190 км/ч)",
     "price": 1190,
-    "images": "img/tires/passenger/winter/Rovelo/RWS677.png"
+    "images": "img/tires/passenger/Rovelo/RWS677.png"
   },
 
   {
@@ -179,7 +179,7 @@
     "loadIndex": "96 (до 710 кг)",
     "speedIndex": "H (до 210 км/ч)",
     "price": 1290,
-    "images": "img/tires/passenger/winter/Petlas/Snowmaster2.png"
+    "images": "img/tires/passenger/Petlas/Snowmaster2.png"
   },
 
 
@@ -196,7 +196,7 @@
     "loadIndex": "92 (до 630 кг)",
     "speedIndex": "H (до 210 км/ч)",
     "price": 1490,
-    "images": "img/tires/passenger/winter/Laufenn/LW31.jpg"
+    "images": "img/tires/passenger/Laufenn/LW31.jpg"
   },
 
 
@@ -215,7 +215,7 @@
     "loadIndex": "97 (до 730 кг)",
     "speedIndex": "Q (до 160 км/ч) XL",
     "price": 1150,
-    "images": "img/tires/passenger/winter/Autogreen/wl6.webp"
+    "images": "img/tires/passenger/Autogreen/wl6.webp"
   },
 
 
@@ -233,7 +233,7 @@
     "loadIndex": "99 (до 775 кг)",
     "speedIndex": "Q (до 160 км/ч) XL",
     "price": 1190,
-    "images": "img/tires/passenger/winter/Autogreen/wl6.webp"
+    "images": "img/tires/passenger/Autogreen/wl6.webp"
   },
 
   {
@@ -248,7 +248,7 @@
     "loadIndex": "99 (до 775 кг)",
     "speedIndex": "H (до 210 км/ч) XL",
     "price": 1230,
-    "images": "img/tires/passenger/winter/Tracmax/XPriviloS130.webp"
+    "images": "img/tires/passenger/Tracmax/XPriviloS130.webp"
   },
 
   {
@@ -263,7 +263,7 @@
     "loadIndex": "95 (до 690 кг)",
     "speedIndex": "T (до 190 км/ч)",
     "price": 1230,
-    "images": "img/tires/passenger/winter/Rovelo/RWS677.png"
+    "images": "img/tires/passenger/Rovelo/RWS677.png"
   },
 
   {
@@ -278,7 +278,7 @@
     "loadIndex": "99 (до 775 кг)",
     "speedIndex": "H (до 210 км/ч)",
     "price": 1290,
-    "images": "img/tires/passenger/winter/Petlas/Snowmaster2Sport.png"
+    "images": "img/tires/passenger/Petlas/Snowmaster2Sport.png"
   },
 
   {
@@ -293,7 +293,7 @@
     "loadIndex": "99 (до 775 кг)",
     "speedIndex": "H (до 210 км/ч)",
     "price": 1780,
-    "images": "img/tires/passenger/winter/Hankook/WinterICeptEvo2W320.jpg"
+    "images": "img/tires/passenger/Hankook/WinterICeptEvo2W320.jpg"
   },
 
 
@@ -313,7 +313,7 @@
     "loadIndex": "102 (до 850 кг)",
     "speedIndex": "H (до 210 км/ч) XL",
     "price": 1140,
-    "images": "img/tires/passenger/winter/Windforce/Snowblazer.jpg"
+    "images": "img/tires/passenger/Windforce/Snowblazer.jpg"
   },
 
   {
@@ -328,6 +328,6 @@
     "loadIndex": "98 (до 750 кг)",
     "speedIndex": "H (до 210 км/ч)",
     "price": 1340,
-    "images": "img/tires/passenger/winter/Habilead/AW33.webp"
+    "images": "img/tires/passenger/Habilead/AW33.webp"
   }
 ]
