@@ -11,7 +11,7 @@
     "loadIndex": "88 (до 560 кг)",
     "speedIndex": "H (до 210 км/ч)",
     "price": 890,
-    "images": "img/tires/passenger/summer/Petlas/ImperiumPT515.jpg"
+    "images": "img/tires/passenger/Petlas/ImperiumPT515.jpg"
   },
   {
     "brand": "Sailun",
@@ -25,7 +25,7 @@
     "loadIndex": "88 (до 560 кг)",
     "speedIndex": "V (до 240 км/ч)",
     "price": 950,
-    "images": "img/tires/passenger/summer/Sailun/AtrezzoElite.jpg"
+    "images": "img/tires/passenger/Sailun/AtrezzoElite.jpg"
   },
   {
     "brand": "Windforce",
@@ -39,7 +39,7 @@
     "loadIndex": "91 (до 615 кг)",
     "speedIndex": "V (до 240 км/ч)",
     "price": 850,
-    "images": "img/tires/passenger/summer/Windforce/CatchforsHP.jpg"
+    "images": "img/tires/passenger/Windforce/CatchforsHP.jpg"
   },
   {
     "brand": "Petlas",
@@ -53,7 +53,7 @@
     "loadIndex": "91 (до 615 кг)",
     "speedIndex": "H (до 210 км/ч)",
     "price": 1050,
-    "images": "img/tires/passenger/summer/Petlas/ImperiumPT515.jpg"
+    "images": "img/tires/passenger/Petlas/ImperiumPT515.jpg"
   },
   {
     "brand": "Sailun",
@@ -67,7 +67,7 @@
     "loadIndex": "95 (до 690 кг)",
     "speedIndex": "H (до 210 км/ч)",
     "price": 940,
-    "images": "img/tires/passenger/summer/Sailun/AtrezzoElite.jpg"
+    "images": "img/tires/passenger/Sailun/AtrezzoElite.jpg"
   },
   {
     "brand": "Windforce",
@@ -81,7 +81,7 @@
     "loadIndex": "94 (до 670 кг)",
     "speedIndex": "V (до 240 км/ч)",
     "price": 990,
-    "images": "img/tires/passenger/summer/Windforce/CatchforsHP.jpg"
+    "images": "img/tires/passenger/Windforce/CatchforsHP.jpg"
   },
   {
     "brand": "Windforce",
@@ -95,7 +95,7 @@
     "loadIndex": "94 (до 670 кг)",
     "speedIndex": "V (до 240 км/ч)",
     "price": 1030,
-    "images": "img/tires/passenger/summer/Windforce/advanfors-h-p-500@2x.webp"
+    "images": "img/tires/passenger/Windforce/advanfors-h-p-500@2x.webp"
   },
   {
     "brand": "Sailun",
@@ -109,7 +109,7 @@
     "loadIndex": "95 (до 690 кг)",
     "speedIndex": "V (до 240 км/ч)",
     "price": 1040,
-    "images": "img/tires/passenger/summer/Sailun/AtrezzoElite.jpg"
+    "images": "img/tires/passenger/Sailun/AtrezzoElite.jpg"
   },
   {
     "brand": "Sunwide",
@@ -123,7 +123,7 @@
     "loadIndex": "96 (до 710 кг)",
     "speedIndex": "H (до 210 км/ч)",
     "price": 1090,
-    "images": "img/tires/passenger/summer/Sunwide/Rolit6.jpg"
+    "images": "img/tires/passenger/Sunwide/Rolit6.jpg"
   },
   {
     "brand": "Petlas",
@@ -137,6 +137,6 @@
     "loadIndex": "94 (до 670 кг)",
     "speedIndex": "V (до 240 км/ч)",
     "price": 1100,
-    "images": "img/tires/passenger/summer/Petlas/primeComfort.png"
+    "images": "img/tires/passenger/Petlas/primeComfort.png"
   }
 ]

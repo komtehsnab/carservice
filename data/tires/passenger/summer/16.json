@@ -11,7 +11,7 @@
     "loadIndex": "91 (до 615 кг)",
     "speedIndex": "V (до 240 км/ч)",
     "price": 1050,
-    "images": "img/tires/passenger/summer/Windforce/CatchforsHP.jpg"
+    "images": "img/tires/passenger/Windforce/CatchforsHP.jpg"
   },
 
   {
@@ -26,7 +26,7 @@
     "loadIndex": "94 (до 670 кг)",
     "speedIndex": "V (до 240 км/ч)",
     "price": 950,
-    "images": "img/tires/passenger/summer/Sunwide/Rolit6.jpg"
+    "images": "img/tires/passenger/Sunwide/Rolit6.jpg"
   },
 
   {
@@ -41,7 +41,7 @@
     "loadIndex": "94 (до 670 кг)",
     "speedIndex": "W (до 270 км/ч)",
     "price": 1070,
-    "images": "img/tires/passenger/summer/Tracmax/XPriviloTX3.webp"
+    "images": "img/tires/passenger/Tracmax/XPriviloTX3.webp"
   },
 
   {
@@ -56,7 +56,7 @@
     "loadIndex": "91 (до 615 кг)",
     "speedIndex": "Y (до 300 км/ч)",
     "price": 1030,
-    "images": "img/tires/passenger/summer/Sailun/AtrezzoZSR2.webp"
+    "images": "img/tires/passenger/Sailun/AtrezzoZSR2.webp"
   },
 
   {
@@ -71,7 +71,7 @@
     "loadIndex": "94 (до 670 кг)",
     "speedIndex": "T (до 190 км/ч)",
     "price": 930,
-    "images": "img/tires/passenger/summer/Tunga/Zodiak2.webp"
+    "images": "img/tires/passenger/Tunga/Zodiak2.webp"
   },
 
   {
@@ -86,7 +86,7 @@
     "loadIndex": "91 (до 615 кг)",
     "speedIndex": "T (до 190 км/ч)",
     "price": 1190,
-    "images": "img/tires/passenger/summer/Petlas/ProgreenPT525.png"
+    "images": "img/tires/passenger/Petlas/ProgreenPT525.png"
   },
 
   {
@@ -101,7 +101,7 @@
     "loadIndex": "92 (до 630 кг)",
     "speedIndex": "V (до 240 км/ч)",
     "price": 990,
-    "images": "img/tires/passenger/summer/Windforce/CatchforsHP.jpg"
+    "images": "img/tires/passenger/Windforce/CatchforsHP.jpg"
   },
 
   {
@@ -116,7 +116,7 @@
     "loadIndex": "94 (до 670 кг",
     "speedIndex": "H (до 210 км/ч)",
     "price": 1170,
-    "images": "img/tires/passenger/summer/Petlas/ProgreenPT525.png"
+    "images": "img/tires/passenger/Petlas/ProgreenPT525.png"
   },
 
   {
@@ -131,7 +131,7 @@
     "loadIndex": "91 (до 615 кг)",
     "speedIndex": "T (до 190 км/ч)",
     "price": 1390,
-    "images": "img/tires/passenger/summer/Uniroyal/RainSport5.jpg"
+    "images": "img/tires/passenger/Uniroyal/RainSport5.jpg"
   },
 
   {
@@ -146,7 +146,7 @@
     "loadIndex": "97 (до 730 кг)",
     "speedIndex": "W (до 270 км/ч)",
     "price": 1150,
-    "images": "img/tires/passenger/summer/Sailun/AtrezzoElite.jpg"
+    "images": "img/tires/passenger/Sailun/AtrezzoElite.jpg"
   },
 
   {
@@ -161,7 +161,7 @@
     "loadIndex": "97 (до 730 кг)",
     "speedIndex": "W (до 270 км/ч)",
     "price": 1090,
-    "images": "img/tires/passenger/summer/Tracmax/XPriviloTX1.webp"
+    "images": "img/tires/passenger/Tracmax/XPriviloTX1.webp"
   },
 
   {
@@ -176,7 +176,7 @@
     "loadIndex": "93 (до 650 кг)",
     "speedIndex": "V (до 240 км/ч)",
     "price": 1230,
-    "images": "img/tires/passenger/summer/Petlas/ImperiumPT515.jpg"
+    "images": "img/tires/passenger/Petlas/ImperiumPT515.jpg"
   },
 
   {
@@ -191,7 +191,7 @@
     "loadIndex": "95 (до 690 кг)",
     "speedIndex": "V (до 240 км/ч)",
     "price": 1090,
-    "images": "img/tires/passenger/summer/Rovelo/RHP780.jpg"
+    "images": "img/tires/passenger/Rovelo/RHP780.jpg"
   },
 
   {
@@ -206,7 +206,7 @@
     "loadIndex": "99 (до 775 кг)",
     "speedIndex": "V (до 240 км/ч) XL",
     "price": 1230,
-    "images": "img/tires/passenger/summer/Sailun/AtrezzoElite.jpg"
+    "images": "img/tires/passenger/Sailun/AtrezzoElite.jpg"
   },
 
   {
@@ -221,7 +221,7 @@
     "loadIndex": "95 (до 690 кг)",
     "speedIndex": "H (до 210 км/ч)",
     "price": 1230,
-    "images": "img/tires/passenger/summer/Tracmax/XPriviloS130.webp"
+    "images": "img/tires/passenger/Tracmax/XPriviloS130.webp"
   },
 
   {
@@ -236,7 +236,7 @@
     "loadIndex": "95 (до 690 кг)",
     "speedIndex": "V (до 240 км/ч)",
     "price": 1290,
-    "images": "img/tires/passenger/summer/Petlas/ProgreenPT525.png"
+    "images": "img/tires/passenger/Petlas/ProgreenPT525.png"
   },
 
   {
@@ -251,7 +251,7 @@
     "loadIndex": "98 (до 750 кг)",
     "speedIndex": "H (до 210 км/ч)",
     "price": 1530,
-    "images": "img/tires/passenger/summer/Laufenn/LK41.jpg"
+    "images": "img/tires/passenger/Laufenn/LK41.jpg"
   },
 
 
@@ -267,7 +267,7 @@
     "loadIndex": "95 (до 690 кг)",
     "speedIndex": "V (до 240 км/ч)",
     "price": 1190,
-    "images": "img/tires/passenger/summer/Sunwide/Rolit6.jpg"
+    "images": "img/tires/passenger/Sunwide/Rolit6.jpg"
   },
 
   {
@@ -282,6 +282,6 @@
     "loadIndex": "120 (до 1400 кг)",
     "speedIndex": "Q (до 160 км/ч)",
     "price": 2190,
-    "images": "img/tires/passenger/summer/Sunwide/Huntsman.jpg"
+    "images": "img/tires/passenger/Sunwide/Huntsman.jpg"
   }
 ]

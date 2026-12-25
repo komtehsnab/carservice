@@ -11,7 +11,7 @@
     "loadIndex": "94 (до 670 кг)",
     "speedIndex": "V (до 240 км/ч)",
     "price": 1390,
-    "images": "img/tires/passenger/summer/Sailun/AtrezzoElite.jpg"
+    "images": "img/tires/passenger/Sailun/AtrezzoElite.jpg"
   },
   {
     "brand": "Laufenn",
@@ -25,6 +25,6 @@
     "loadIndex": "95 (до 690 кг)",
     "speedIndex": "W (до 270 км/ч)",
     "price": 1690,
-    "images": "img/tires/passenger/summer/Laufenn/LK01.webp"
+    "images": "img/tires/passenger/Laufenn/LK01.webp"
   }
 ]
